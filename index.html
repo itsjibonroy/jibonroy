@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jibon Roy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f5f7fb;
+  color:#0b1d33;
+}
+
+.container{
+  width:92%;
+  max-width:720px;
+  margin:auto;
+  padding:25px 0 40px;
+}
+
+/* PROFILE */
+.profile-card{
+  background:linear-gradient(135deg,#00c6ff,#7b61ff);
+  border-radius:38px;
+  padding:38px 25px;
+  text-align:center;
+  color:white;
+  margin-bottom:35px;
+}
+
+.profile-card img{
+  width:125px;
+  height:125px;
+  border-radius:50%;
+  border:4px solid #fff;
+  margin-bottom:18px;
+}
+
+.profile-card h1{
+  font-size:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+}
+
+/* VERIFIED BADGE */
+.verified-badge{
+  width:22px;
+  height:22px;
+  background:#1d9bf0;
+  border-radius:50%;
+  position:relative;
+}
+
+.verified-badge::before{
+  content:"";
+  position:absolute;
+  left:6px;
+  top:7px;
+  width:8px;
+  height:4px;
+  border-left:2px solid #fff;
+  border-bottom:2px solid #fff;
+  transform:rotate(-45deg);
+}
+
+.profile-card p{
+  margin:10px 0 20px;
+}
+
+/* MENU */
+.menu-buttons{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+}
+
+.menu-btn{
+  padding:12px 20px;
+  border-radius:25px;
+  border:none;
+  background:rgba(255,255,255,0.2);
+  color:white;
+  cursor:pointer;
+}
+
+.menu-btn.active{
+  background:white;
+  color:#000;
+}
+
+/* CONTENT */
+.content-section{display:none;}
+.content-section.active{display:block;}
+
+/* BOX */
+.home-box,
+.contact-box{
+  background:white;
+  border-radius:30px;
+  padding:25px;
+  margin-bottom:25px;
+}
+
+.home-box h2,
+.contact-box h2{
+  margin-bottom:15px;
+}
+
+.home-box p{
+  color:#6d7b8f;
+}
+
+/* SOCIAL */
+.social-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#eef3f8;
+  padding:15px;
+  border-radius:20px;
+  margin-bottom:12px;
+  text-decoration:none;
+}
+
+.social-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.social-left img{
+  width:45px;
+  height:45px;
+}
+
+.arrow{
+  font-size:25px;
+  color:#6d7b8f;
+}
+
+/* ✅ FOOTER (FIXED) */
+.footer{
+  margin-top:25px;
+  text-align:center;
+  font-size:13px;
+  color:#6d7b8f;
+
+  background:none;
+  border-radius:0;
+  padding:0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- PROFILE -->
+  <div class="profile-card">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXTZ_6jXsO3uPwdNP0KMu2-C48wlQ7A3opBZxicnPMCopY_8NPAIAWtVnI1EV-xZyf_zR2u74YwV4UIX4wJ-r6YrKyXwlaQZy587nZCJGUR2ajWEcqMTsQwNFiraxGQPJgG3rxe-CqGwCRh8wVXC8jMJvjRN_NOF9eiY6lGk1ToMNTlxNSkH6QEfbtImvV/s1024/555556842_3712941892332225_1820896194382005049_n.jpg">
+
+    <h1>
+      Jibon Roy
+      <span class="verified-badge"></span>
+    </h1>
+
+    <p>CEO • Digital Entrepreneur • Digital Marketer</p>
+
+    <div class="menu-buttons">
+      <button class="menu-btn active" onclick="showSection('home',this)">About</button>
+      <button class="menu-btn" onclick="showSection('contact',this)">Contact</button>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div id="home" class="content-section active">
+    <div class="home-box">
+      <h2>About</h2>
+      <p>
+        Jibon Roy is a Digital Marketer, Content Creator, and Web Designer. 
+        He started his career in digital marketing and web design. 
+        He is the Founder and CEO of Bangladeshi Red Spammer.
+      </p>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div id="contact" class="content-section">
+    <div class="contact-box">
+      <h2>Social</h2>
+
+      <a href="https://www.facebook.com/itsJibonRoy" class="social-item">
+        <div class="social-left">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+          <h3>Facebook</h3>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+
+      <a href="#" class="social-item">
+        <div class="social-left">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+          <h3>WhatsApp</h3>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ✅ FOOTER INSIDE SAME CONTAINER -->
+  <footer class="footer">
+    © 2026 JIBON ROY. All rights reserved.
+  </footer>
+
+</div>
+
+<script>
+function showSection(id,btn){
+  document.querySelectorAll('.content-section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.menu-btn').forEach(b=>b.classList.remove('active'));
+
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
